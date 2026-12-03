@@ -3,7 +3,7 @@
     "id": 1,
     "band": "Måneskin",
     "album_title": "RUSH! (ARE U COMING?)",
-    "play_count": 48,
+    "play_count": 0,
     "mood_tags": [
       "신나는",
       "텐션업",
@@ -22,7 +22,7 @@
     "id": 2,
     "band": "The Rolling Stones",
     "album_title": "Foreign Tongues, Loose Lips",
-    "play_count": 32,
+    "play_count": 0,
     "mood_tags": [
       "클래식락",
       "드라이브",
@@ -41,7 +41,7 @@
     "id": 3,
     "band": "Gorillaz",
     "album_title": "Cracker Island",
-    "play_count": 44,
+    "play_count": 0,
     "mood_tags": [
       "신나는",
       "일렉트로닉",
@@ -60,7 +60,7 @@
     "id": 4,
     "band": "Gorillaz",
     "album_title": "The Now Now",
-    "play_count": 39,
+    "play_count": 0,
     "mood_tags": [
       "잔잔한",
       "차분한",
@@ -79,7 +79,7 @@
     "id": 5,
     "band": "Oasis",
     "album_title": "(What's The Story) Morning Glory?",
-    "play_count": 53,
+    "play_count": 0,
     "mood_tags": [
       "울림있는",
       "감성적인",
@@ -97,7 +97,7 @@
     "id": 6,
     "band": "Radiohead",
     "album_title": "Pablo Honey",
-    "play_count": 36,
+    "play_count": 0,
     "mood_tags": [
       "잔잔한",
       "우울한",
@@ -116,7 +116,7 @@
     "id": 7,
     "band": "Foo Fighters",
     "album_title": "Echoes, Silence, Patience & Grace",
-    "play_count": 34,
+    "play_count": 0,
     "mood_tags": [
       "잔잔한",
       "차분한",
@@ -135,7 +135,7 @@
     "id": 8,
     "band": "Foo Fighters",
     "album_title": "Wasting Light",
-    "play_count": 41,
+    "play_count": 0,
     "mood_tags": [
       "신나는",
       "에너지",
@@ -154,7 +154,7 @@
     "id": 9,
     "band": "AC/DC",
     "album_title": "Back In Black",
-    "play_count": 46,
+    "play_count": 0,
     "mood_tags": [
       "신나는",
       "텐션업",
@@ -173,7 +173,7 @@
     "id": 10,
     "band": "Guns N' Roses",
     "album_title": "Appetite For Destruction",
-    "play_count": 50,
+    "play_count": 0,
     "mood_tags": [
       "신나는",
       "텐션업",
@@ -192,7 +192,7 @@
     "id": 11,
     "band": "KISS",
     "album_title": "Dynasty",
-    "play_count": 1,
+    "play_count": 0,
     "mood_tags": [
       "글램록",
       "하드록",

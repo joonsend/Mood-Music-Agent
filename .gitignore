@@ -1,8 +1,8 @@
-# 환경 변수 및 비밀키
+# API 키 등 비밀 정보가 담긴 환경 변수 파일
 .env
 .env.*
 
-# Python 캐시 및 가상환경
+# 파이썬 캐시와 가상환경
 __pycache__/
 *.py[cod]
 *$py.class
@@ -11,7 +11,7 @@ __pycache__/
 venv/
 env/
 
-# Streamlit / 에디터 / OS 부산물
+# Streamlit 비밀 설정과 운영체제가 만드는 파일
 .streamlit/secrets.toml
 .DS_Store
 Thumbs.db

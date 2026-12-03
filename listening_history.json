@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "band": "Måneskin",
+    "album_title": "RUSH! (ARE U COMING?)",
+    "play_count": 48,
+    "mood_tags": [
+      "신나는",
+      "텐션업",
+      "에너지",
+      "기분전환",
+      "파티"
+    ],
+    "tracks_preview": [
+      "HONEY (ARE U COMING?)",
+      "MAMMAMIA",
+      "THE LONELIEST"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=HZnNt9nnEhw&list=OLAK5uy_lkfTBa8mi9nav9poFWV7c-O3bsl849_Uc"
+  },
+  {
+    "id": 2,
+    "band": "The Rolling Stones",
+    "album_title": "Foreign Tongues, Loose Lips",
+    "play_count": 32,
+    "mood_tags": [
+      "클래식락",
+      "드라이브",
+      "그루브",
+      "자유로운",
+      "여유"
+    ],
+    "tracks_preview": [
+      "대표 수록곡 1",
+      "대표 수록곡 2",
+      "대표 수록곡 3"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=CS8g2VsOF38&list=OLAK5uy_mzY937Jrt1pgZDXPVK_TguYx0nraI50Lo&pp=0gcJCZEGa94AFGB0"
+  },
+  {
+    "id": 3,
+    "band": "Gorillaz",
+    "album_title": "Cracker Island",
+    "play_count": 44,
+    "mood_tags": [
+      "신나는",
+      "일렉트로닉",
+      "힙합",
+      "드라이브",
+      "세련된"
+    ],
+    "tracks_preview": [
+      "Cracker Island (feat. Thundercat)",
+      "New Gold (feat. Tame Impala and Bootie Brown)",
+      "Baby Queen"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=S03T47hapAc&list=OLAK5uy_muYdOarbYhS_nNCTsnpv_nA_E3MhmddAM&pp=0gcJCX0DOCosWNin"
+  },
+  {
+    "id": 4,
+    "band": "Gorillaz",
+    "album_title": "The Now Now",
+    "play_count": 39,
+    "mood_tags": [
+      "잔잔한",
+      "차분한",
+      "새벽",
+      "감성적인",
+      "휴식"
+    ],
+    "tracks_preview": [
+      "Humility",
+      "Tranz",
+      "Souk Eye"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=E5yFcdPAGv0&list=OLAK5uy_m1Sv_i9PoXXZYgI8w7g-jM1lx1oeDtUzg"
+  },
+  {
+    "id": 5,
+    "band": "Oasis",
+    "album_title": "(What's The Story) Morning Glory?",
+    "play_count": 53,
+    "mood_tags": [
+      "울림있는",
+      "감성적인",
+      "위로",
+      "비오는날"
+    ],
+    "tracks_preview": [
+      "Wonderwall",
+      "Don't Look Back in Anger",
+      "Champagne Supernova"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=7HF1Sfos3v4&list=OLAK5uy_nCTMGsX30WgPOVoWUA38Uj_VSYHxLRA7w"
+  },
+  {
+    "id": 6,
+    "band": "Radiohead",
+    "album_title": "Pablo Honey",
+    "play_count": 36,
+    "mood_tags": [
+      "잔잔한",
+      "우울한",
+      "새벽",
+      "과제",
+      "몰입"
+    ],
+    "tracks_preview": [
+      "Creep",
+      "Stop Whispering",
+      "Anyone Can Play Guitar"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=OzL7u5teZhg&list=OLAK5uy_kogOCcCSJj35BNnHBOHHq4ueqasxkFP8g"
+  },
+  {
+    "id": 7,
+    "band": "Foo Fighters",
+    "album_title": "Echoes, Silence, Patience & Grace",
+    "play_count": 34,
+    "mood_tags": [
+      "잔잔한",
+      "차분한",
+      "감성적인",
+      "위로",
+      "여운"
+    ],
+    "tracks_preview": [
+      "The Pretender",
+      "Long Road to Ruin",
+      "Stranger Things Have Happened"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=SBjQ9tuuTJQ&list=OLAK5uy_nWok7ZiMA9l2nQdtOM7EX--blI0jRIduo"
+  },
+  {
+    "id": 8,
+    "band": "Foo Fighters",
+    "album_title": "Wasting Light",
+    "play_count": 41,
+    "mood_tags": [
+      "신나는",
+      "에너지",
+      "집중",
+      "밤샘",
+      "강렬한"
+    ],
+    "tracks_preview": [
+      "Rope",
+      "Walk",
+      "These Days"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=PbdRBLabJWU&list=OLAK5uy_mb30iJFvuOb8_h5telqo_ZAw_QQe-bx9U"
+  },
+  {
+    "id": 9,
+    "band": "AC/DC",
+    "album_title": "Back In Black",
+    "play_count": 46,
+    "mood_tags": [
+      "신나는",
+      "텐션업",
+      "에너지",
+      "강렬한",
+      "하드락"
+    ],
+    "tracks_preview": [
+      "Hells Bells",
+      "Shoot to Thrill",
+      "Back in Black"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=etAIpkdhU9Q&list=OLAK5uy_l83XNDdw6yoNRNhqxzLgFthzDohguKu_A"
+  },
+  {
+    "id": 10,
+    "band": "Guns N' Roses",
+    "album_title": "Appetite For Destruction",
+    "play_count": 50,
+    "mood_tags": [
+      "신나는",
+      "텐션업",
+      "에너지",
+      "드라이브",
+      "명반"
+    ],
+    "tracks_preview": [
+      "Welcome to the Jungle",
+      "Paradise City",
+      "Sweet Child o' Mine"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=o1tj2zJ2Wvg&list=OLAK5uy_n13hmdsIozcCRyaY4cRDuuviphpfbzPrw"
+  },
+  {
+    "id": 11,
+    "band": "KISS",
+    "album_title": "Dynasty",
+    "play_count": 1,
+    "mood_tags": [
+      "글램록",
+      "하드록",
+      "디스코록",
+      "신나는",
+      "에너지"
+    ],
+    "tracks_preview": [
+      "I Was Made for Lovin' You",
+      "2,000 Man",
+      "Sure Know Something",
+      "Dirty Livin'"
+    ],
+    "playlist_url": "https://www.youtube.com/watch?v=ZhIsAZO5gl0&list=OLAK5uy_ncFcM8wAcCeUwKP1VqooIYZan7yN49mW4"
+  }
+]
